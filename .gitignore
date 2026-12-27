@@ -1,0 +1,18 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Dataset and extracted data
+dataset/
+*.wav
+*.mp3
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Development files
+.vscode/
+.DS_Store
